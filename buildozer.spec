@@ -1,4 +1,5 @@
 [app]
+android.accept_sdk_license = True
 title = Free India
 package.name = freeindia
 package.domain = org.test
